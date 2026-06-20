@@ -1,0 +1,468 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+Georgian:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Sen:wght@400..800&display=swap');
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+
+.gen-bodi{
+    border: 1px solid;
+    width: 100%;
+    height: 1200px;
+    background-color: #101418;
+}
+
+.box-parent1{
+    border: 0px solid white;
+    margin: 50px auto;
+    width: 500px;
+    height: 500px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+align-items: center;
+}
+
+.search-btn{
+    border: 0px solid blue;
+    display: flex;
+}
+
+.search-box{
+    border: 1px solid grey;
+    width: 370px;
+    height: 40px;
+    display: flex;
+}
+.place{
+    background-color: transparent;
+    border: 0px solid;
+    height: 40px;
+    width: 271px;
+    color: white;
+}
+.gen-box{
+    display: flex;
+}
+.btn-lang{
+border: 0px solid white;
+height: 30px;
+width: 45px;
+margin-top: 5px;
+margin-left: 3px;
+display: flex;
+align-items: center;
+
+}
+.btn-lang:hover{
+    background-color: grey;
+}
+.EN{
+    color: gray;
+}
+.EN:hover{
+    color: white;
+}
+.fa-angle-down{
+    color: gray;
+    font-weight: 100;
+}
+.fa-angle-down:hover{
+    color: white;
+}
+.btn-icn{
+    border: 1px solid grey;
+    height: 40px;
+    width: 50px;
+    background-color: #3366cc;
+}
+ 
+.fa-magnifying-glass{
+    color:white;
+    font-size: 20px;
+    font-weight: 100;
+}
+
+.inner1{
+    border: 0px solid white;
+    margin: auto;
+    margin-top: -35px;
+    width: 438px;
+    height: 370px;
+    border-radius: 50%;
+    display: grid;
+    
+}
+.names{
+    border: 0px solid white;
+    display: flex;
+    flex-direction: column;
+    margin-top: 45px;
+}
+.wiki-name{
+font-family:'Times New Roman', Times, serif;
+color: white;
+margin: auto;
+margin-top: 20px;
+font-size: 35px;
+}
+.wiki-name2{
+font-family: Georgia, 'Times New Roman', Times, serif;
+color: white;
+margin: auto;
+margin-top: 0px;
+font-size: 15px;
+}
+
+
+.wiki-img{
+    width: 204px;
+    height: 190px;
+    margin: auto;
+    margin-top: 100px;
+    
+}
+.inner-box{
+    border: 0px solid white;
+    width: 90px;
+    /* height: 20px; */
+}
+
+.box1{
+    position: absolute;
+    left: 27px;
+    top: 170px;
+    width: 130px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+.box2{
+   position: absolute;
+    left: -15px;
+    top: 228px;
+    width: 160px;
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+}
+.box3{
+   position: absolute;
+    left: -15px;
+    top: 290px;
+    width: 160px;
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+}
+.box4{
+   position: absolute;
+    left:-13px;
+    top: 340px;
+    width: 160px;
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+}
+.box5{
+   position: absolute;
+    left: 35px;
+    top: 390px;
+    width: 160px;
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+}
+.box6{
+  position: absolute;
+    left: 287px;
+    top: 390px;
+    width: 160px;
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+}
+.box7{
+   position: absolute;
+    left: 340px;
+    top: 340px;
+    width: 160px;
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+}
+.box8{
+    position: absolute;
+    left: 355px;
+    top: 290px;
+    width: 160px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.box9{
+   position: absolute;
+    left: 361px;
+    top: 228px;
+    width: 141px;
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+}
+.box10{
+   position: absolute;
+    left: 345px;
+    top: 170px;
+    width: 130px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+     
+}
+
+.langs{
+    text-decoration: none;
+    color: #81a1e8;
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 15px;
+}
+.lang-sub{
+    color: gray;
+    font-size: 14px;
+}
+.lang-sub2{
+    color: gray;
+    font-size: 12px;
+}
+.lang-sub3{
+    color: gray;
+    font-size: 12px;
+}
+.below-search{
+    margin-top: -5px;
+    border: .5px solid grey;
+    width: 330px;
+    height: 40px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    
+}
+
+.fa-language{
+    color: #3263d5;
+    font-size: 17px;
+
+}
+.read{
+    color: #88a3e8;
+}
+.under{
+    color: white;
+}
+
+.line{
+   /* flex:; */
+   height: 1px;
+   background-color: #a2a9b1;
+   width: 15%;
+   opacity: .5;
+}
+.parent-below{
+border: 0px solid red;
+display: flex;
+align-items: center;
+width: 400px;
+margin: auto;
+gap: 5px;
+margin-bottom: 30px;
+}
+
+.sec2{
+    border: 1px solid white;
+    width: 100%;
+    height: 100px;
+}
+hr{
+    width: 1500px;
+    margin: auto;
+    opacity: .5;
+}
+.hosts-parents{
+    border: 0px solid red;
+    gap: 10px;
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 50px;
+    
+}
+.wiki-host{
+    border: 0px solid white;
+    width: 320px;
+    height: 199px;
+}
+.mth-lgtxt{
+    border: 0px solid yellow;
+    display: flex;
+    line-height: 1.2;
+}
+.mth-lgtxt2{
+    border: 0px solid yellow;
+    display: flex;
+    line-height: 1.2;
+    height: 150px;
+    position: relative;
+    background-color:  #202122;
+}
+.img2{
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    top: 10px;
+    left: 50px;
+}
+.wiki-host1{
+    width:300px;
+}
+.host2{
+    background-color:;
+
+}
+.down{
+    color: #88a3e8;
+    font-family: sans-serif;
+    font-weight: 700;
+    font-size: 13px;
+}
+.founda{
+    color: grey;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 13px;
+}
+.founda2{
+    margin-top: 20px;
+    color: white;
+    opacity: .7;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 12px;
+}
+.get{
+    height: 200px;
+    width: 250px;
+
+}
+.founda-sub{
+    margin-top: 10px;
+    color: #88a3e8;
+    font-size: 13px;
+}
+
+.master-sub{
+display: flex;
+gap: 40px;
+}
+
+.grid-parent{
+    border:;
+    margin-top: 65px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr;
+    column-gap: 110px;
+    
+}
+
+.gb{
+    border: 0px solid blue;
+    width: 220px;
+    height: 70px;
+}
+.gb-inner1{
+    display: flex;
+}
+.gb-inner-img{
+    width: 70px;
+    height: 70px;
+    margin-left: 0px;
+}
+.gb2-inner{
+    border: 0px solid whitesmoke;
+}
+.hea{
+    color: #88a3e8;
+}
+.bdy{
+    color: grey;
+}
+.b1{
+    /* background-color: #3263d5; */
+}
+
+
+.b2{
+    /* background-color: green; */
+}
+.b3{
+    /* background-color: red; */
+}
+.b4{
+    /* background-color: white; */
+}
+.b5{
+    /* background-color: brown; */
+}
+.b6{
+    /* background-color: yellow; */
+    width: 260px;
+}
+.b7{
+    /* background-color: orange; */
+    width: 260px;
+}
+.b8{
+    /* background-color: black; */
+    width: 260px;
+}
+.b9{
+    /* background-color: darkgray; */
+}
+.b10{
+    /* background-color: fuchsia; */
+}
+.b11{
+    /* background-color: floralwhite; */
+}
+.b12{
+    /* background-color: violet; */
+    width: 260px;
+}
+
+.sect-3{
+    border: 0px solid white;
+    width: 760px;
+    margin: auto;
+    margin-top: 10px;
+    }
+
+.dot{
+    /* font-size: 1.5rem; */
+}
+.this{
+ color: grey;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 13px;
+    
+}
+.word-paint{
+    color: #88a3e8;
+}
